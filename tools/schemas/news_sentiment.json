@@ -1,0 +1,26 @@
+{
+  "name": "news_sentiment",
+  "description": "Retrieves and analyzes the sentiment of recent news articles matching a search query or company name.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "The search term or company name to fetch news for"
+      },
+      "num_articles": {
+        "type": "integer",
+        "default": 10,
+        "description": "Number of articles to analyze"
+      },
+      "lookback_days": {
+        "type": "integer",
+        "default": 30,
+        "description": "Number of historical days to check"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

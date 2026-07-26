@@ -1,0 +1,38 @@
+{
+  "name": "vector_db_store",
+  "description": "Saves structured findings or reports into the agent's long-term vector database memory.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "content": {
+        "type": "string",
+        "description": "The text content or findings to store"
+      },
+      "metadata": {
+        "type": "object",
+        "properties": {
+          "ticker": {
+            "type": "string",
+            "description": "Ticker symbol of the company"
+          },
+          "source_type": {
+            "type": "string",
+            "description": "Type of source (e.g., '10-K', 'news', 'earnings')"
+          },
+          "date": {
+            "type": "string",
+            "description": "Date of the source document"
+          }
+        },
+        "required": [
+          "ticker",
+          "source_type"
+        ]
+      }
+    },
+    "required": [
+      "content",
+      "metadata"
+    ]
+  }
+}

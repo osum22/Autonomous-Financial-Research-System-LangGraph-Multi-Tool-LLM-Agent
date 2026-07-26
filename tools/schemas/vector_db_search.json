@@ -1,0 +1,21 @@
+{
+  "name": "vector_db_search",
+  "description": "Searches the agent's long-term memory (vector database) for previously retrieved research findings.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "The search query to match against stored documents"
+      },
+      "top_k": {
+        "type": "integer",
+        "default": 5,
+        "description": "Number of matches to return"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

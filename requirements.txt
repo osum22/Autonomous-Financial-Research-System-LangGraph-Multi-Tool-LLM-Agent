@@ -1,0 +1,66 @@
+# ==============================================================================
+# Autonomous Financial Research System - Dependencies
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Core Agent Framework
+# ------------------------------------------------------------------------------
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0          # ChatOpenAI — used for both Gemini + OpenAI backends
+langgraph>=0.2.0
+
+# ------------------------------------------------------------------------------
+# Google Gemini Integration
+#   - langchain-google-genai: provides GoogleGenerativeAIEmbeddings
+#   - google-genai: consolidated SDK required by langchain-google-genai >= 4.0
+# ------------------------------------------------------------------------------
+langchain-google-genai>=2.0.0
+google-genai>=1.0.0
+langchain-google-vertexai>=2.0.0
+google-auth>=2.29.0
+
+# ------------------------------------------------------------------------------
+# Configuration & Data Validation
+# ------------------------------------------------------------------------------
+pydantic>=2.7.0
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
+
+# ------------------------------------------------------------------------------
+# Database & Embeddings (Memory Layer)
+# ------------------------------------------------------------------------------
+chromadb>=0.5.0
+sentence-transformers>=3.0.0     # Local fallback embedding model (all-MiniLM-L6-v2)
+
+# ------------------------------------------------------------------------------
+# Tools & Financial APIs
+# ------------------------------------------------------------------------------
+yfinance>=0.2.38
+pandas>=2.2.1
+numpy>=1.26.4
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+textblob>=0.18.0                 # Sentiment analysis for news_sentiment tool
+tavily-python>=0.3.0             # Tavily web search client
+
+# ------------------------------------------------------------------------------
+# Orchestration & Flow Control
+# ------------------------------------------------------------------------------
+tenacity>=8.2.3                  # Retry with exponential backoff
+jinja2>=3.1.3                    # Report templating
+
+# ------------------------------------------------------------------------------
+# Utilities
+# ------------------------------------------------------------------------------
+tiktoken>=0.7.0                  # Token counting for context window management
+rich>=13.0.0                     # Terminal output formatting for agent traces
+httpx>=0.27.0                    # Async HTTP client
+
+# ------------------------------------------------------------------------------
+# Development & Testing
+# ------------------------------------------------------------------------------
+pytest>=8.1.1
+pytest-asyncio>=0.23.0
+black>=24.3.0
+flake8>=7.0.0

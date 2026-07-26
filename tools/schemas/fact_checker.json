@@ -1,0 +1,23 @@
+{
+  "name": "fact_checker",
+  "description": "Cross-references a research claim against multiple source documents to verify its accuracy and confidence score.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "claim": {
+        "type": "string",
+        "description": "The specific statement or number to verify"
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of source texts or IDs to check the claim against"
+      }
+    },
+    "required": [
+      "claim"
+    ]
+  }
+}

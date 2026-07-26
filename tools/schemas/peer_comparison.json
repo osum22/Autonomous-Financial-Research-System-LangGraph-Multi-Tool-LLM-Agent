@@ -1,0 +1,28 @@
+{
+  "name": "peer_comparison",
+  "description": "Identifies primary peer companies in the same sector/industry and returns comparative valuation metrics.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "ticker": {
+        "type": "string",
+        "description": "Stock ticker symbol to compare peers against"
+      },
+      "num_peers": {
+        "type": "integer",
+        "default": 5,
+        "description": "Number of peer companies to compare"
+      },
+      "metrics": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Specific metrics to compare (e.g., P/E, EV/EBITDA, ROE)"
+      }
+    },
+    "required": [
+      "ticker"
+    ]
+  }
+}

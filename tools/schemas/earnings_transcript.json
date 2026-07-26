@@ -1,0 +1,32 @@
+{
+  "name": "earnings_transcript",
+  "description": "Retrieves the full earnings call transcript for a given company, quarter, and year.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "ticker": {
+        "type": "string",
+        "description": "Stock ticker symbol (e.g., AAPL)"
+      },
+      "quarter": {
+        "type": "string",
+        "enum": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "description": "Quarter of the earnings call"
+      },
+      "year": {
+        "type": "integer",
+        "description": "Year of the earnings call"
+      }
+    },
+    "required": [
+      "ticker",
+      "quarter",
+      "year"
+    ]
+  }
+}

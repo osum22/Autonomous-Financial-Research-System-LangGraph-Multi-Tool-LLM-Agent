@@ -1,0 +1,112 @@
+{
+  "challenge_id": 6,
+  "challenge_name": "Ambiguous Query \u2014 Banking Sector",
+  "query": "What's happening with the banks? Summarise the key themes across JPMorgan, Bank of America, and Wells Fargo.",
+  "result_file": "results/challenge_6.md",
+  "evaluation": {
+    "heuristic_scores": {
+      "markdown_validation": 1.0,
+      "required_sections": 1.0,
+      "tabular_presentation": 1.0,
+      "source_attribution_count": 1.0,
+      "citation_format": 1.0,
+      "query_disambiguation": 1.0,
+      "assumption_listing": 1.0,
+      "graceful_degradation": 1.0,
+      "generation_time": 0.9714,
+      "retrieval_latency": 0.9818,
+      "token_efficiency": 1.0,
+      "plan_quality": 1.0
+    },
+    "llm_scores": {
+      "intent_classification": {
+        "score": 0.5,
+        "feedback": "The report correctly identified the need for a sector summary but failed to incorporate the explicit request for themes across specific banks (JPM, BAC, WFC)."
+      },
+      "entity_extraction": {
+        "score": 0.2,
+        "feedback": "The report identified JPMorgan, Bank of America, and Wells Fargo in its disambiguation, but then explicitly stated it would not provide specific analysis for these entities, thus failing the core request."
+      },
+      "sub_task_decomposition": {
+        "score": 0.8,
+        "feedback": "The report effectively breaks down the analysis into clear, logically headed sections (Executive Summary, Financial Analysis, Risk Assessment), demonstrating strong structural decomposition."
+      },
+      "financial_data_coverage": {
+        "score": 0.1,
+        "feedback": "The report provides sector-level financial data but completely lacks specific financial metrics (revenue, margins, EPS, FCF) for the requested individual banks (JPM, BAC, WFC)."
+      },
+      "missing_evidence_flag": {
+        "score": 1.0,
+        "feedback": "The report explicitly flags the unavailability of direct financial statement data for the specific institutions, clearly explaining its pivot to a sector-level analysis."
+      },
+      "financial_reasoning": {
+        "score": 0.8,
+        "feedback": "The financial reasoning applied to the sector-level trends, such as ROA stability, interest rate management, and capital ratios, is generally sound and well-articulated."
+      },
+      "numerical_correctness": {
+        "score": 0.4,
+        "feedback": "The report contains a significant numerical inaccuracy regarding the stated 'current policy rate' of the Federal Reserve (3.50%-3.75%), which contradicts other rates cited for 2023/2024."
+      },
+      "conflicting_source_synthesis": {
+        "score": 0.5,
+        "feedback": "The report cites multiple sources but does not present or attempt to reconcile any potentially conflicting figures between them, which is neither a strength nor a weakness if no conflicts existed."
+      },
+      "hallucination_score": {
+        "score": 0.3,
+        "feedback": "The report fundamentally misinterprets the user's specific query by ignoring the named banks and suffers from a clear numerical hallucination regarding the Federal Reserve's 'current policy rate'."
+      },
+      "depth_analysis": {
+        "score": 0.8,
+        "feedback": "For a sector-level analysis, the report demonstrates good depth by discussing macro context, regulatory changes, technological disruption (AI), and their associated risks and opportunities."
+      },
+      "synthesis_quality": {
+        "score": 0.9,
+        "feedback": "The narrative is cohesive, well-structured, and synthesizes various broad themes (monetary policy, regulation, AI) into a coherent and readable overview of the banking sector's transformation."
+      }
+    },
+    "all_scores": {
+      "markdown_validation": 1.0,
+      "required_sections": 1.0,
+      "tabular_presentation": 1.0,
+      "source_attribution_count": 1.0,
+      "citation_format": 1.0,
+      "query_disambiguation": 1.0,
+      "assumption_listing": 1.0,
+      "graceful_degradation": 1.0,
+      "generation_time": 0.9714,
+      "retrieval_latency": 0.9818,
+      "token_efficiency": 1.0,
+      "plan_quality": 1.0,
+      "intent_classification": 0.5,
+      "entity_extraction": 0.2,
+      "sub_task_decomposition": 0.8,
+      "financial_data_coverage": 0.1,
+      "missing_evidence_flag": 1.0,
+      "financial_reasoning": 0.8,
+      "numerical_correctness": 0.4,
+      "conflicting_source_synthesis": 0.5,
+      "hallucination_score": 0.3,
+      "depth_analysis": 0.8,
+      "synthesis_quality": 0.9
+    },
+    "aggregated": {
+      "intent_alignment_avg": 0.5,
+      "retrieval_evidence_avg": 0.775,
+      "content_rigor_avg": 0.56,
+      "structure_presentation_avg": 1.0,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883,
+      "overall_quality_score": 0.7432,
+      "letter_grade": "B"
+    },
+    "performance": {
+      "generation_time_sec": 18.0,
+      "retrieval_latency_sec": 6.0,
+      "token_estimate": 2921,
+      "word_count": 2247,
+      "char_count": 17593,
+      "tool_call_count": 4
+    },
+    "eval_latency_sec": 26.283
+  }
+}

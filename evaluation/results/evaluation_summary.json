@@ -1,0 +1,122 @@
+[
+  {
+    "challenge_id": 1,
+    "challenge_name": "Microsoft Company Profile",
+    "overall_quality_score": 0.9249,
+    "letter_grade": "A+",
+    "category_averages": {
+      "intent_alignment_avg": 1.0,
+      "retrieval_evidence_avg": 0.9,
+      "content_rigor_avg": 0.92,
+      "structure_presentation_avg": 0.6667,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_01_eval.json"
+  },
+  {
+    "challenge_id": 2,
+    "challenge_name": "Tesla Cash Flow Analysis",
+    "overall_quality_score": 0.8366,
+    "letter_grade": "A-",
+    "category_averages": {
+      "intent_alignment_avg": 0.7333,
+      "retrieval_evidence_avg": 0.875,
+      "content_rigor_avg": 0.8,
+      "structure_presentation_avg": 0.6667,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_02_eval.json"
+  },
+  {
+    "challenge_id": 3,
+    "challenge_name": "Risk Assessment (Placeholder)",
+    "overall_quality_score": 0.8149,
+    "letter_grade": "A-",
+    "category_averages": {
+      "intent_alignment_avg": 0.7333,
+      "retrieval_evidence_avg": 0.55,
+      "content_rigor_avg": 0.84,
+      "structure_presentation_avg": 1.0,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_03_eval.json"
+  },
+  {
+    "challenge_id": 4,
+    "challenge_name": "Industry Comparison (Placeholder)",
+    "overall_quality_score": 0.8082,
+    "letter_grade": "A-",
+    "category_averages": {
+      "intent_alignment_avg": 0.7,
+      "retrieval_evidence_avg": 0.95,
+      "content_rigor_avg": 0.52,
+      "structure_presentation_avg": 1.0,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_04_eval.json"
+  },
+  {
+    "challenge_id": 5,
+    "challenge_name": "Contradictory Data / Synthesis Challenge",
+    "overall_quality_score": 0.7833,
+    "letter_grade": "B+",
+    "category_averages": {
+      "intent_alignment_avg": 0.9667,
+      "retrieval_evidence_avg": 0.325,
+      "content_rigor_avg": 0.84,
+      "structure_presentation_avg": 0.6667,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_05_eval.json"
+  },
+  {
+    "challenge_id": 6,
+    "challenge_name": "Ambiguous Query \u2014 Banking Sector",
+    "overall_quality_score": 0.7432,
+    "letter_grade": "B",
+    "category_averages": {
+      "intent_alignment_avg": 0.5,
+      "retrieval_evidence_avg": 0.775,
+      "content_rigor_avg": 0.56,
+      "structure_presentation_avg": 1.0,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_06_eval.json"
+  },
+  {
+    "challenge_id": 7,
+    "challenge_name": "Sector Thematic + Memory Integration",
+    "overall_quality_score": 0.8616,
+    "letter_grade": "A",
+    "category_averages": {
+      "intent_alignment_avg": 0.9667,
+      "retrieval_evidence_avg": 0.425,
+      "content_rigor_avg": 0.94,
+      "structure_presentation_avg": 1.0,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_07_eval.json"
+  },
+  {
+    "challenge_id": 8,
+    "challenge_name": "Full Report + Graceful Degradation",
+    "overall_quality_score": 0.9066,
+    "letter_grade": "A+",
+    "category_averages": {
+      "intent_alignment_avg": 0.8333,
+      "retrieval_evidence_avg": 0.975,
+      "content_rigor_avg": 0.92,
+      "structure_presentation_avg": 0.6667,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883
+    },
+    "result_file": "evaluation\\results\\challenge_08_eval.json"
+  }
+]

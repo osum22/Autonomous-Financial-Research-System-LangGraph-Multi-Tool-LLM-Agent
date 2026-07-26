@@ -1,0 +1,26 @@
+{
+  "name": "calculation_engine",
+  "description": "Performs standard financial analysis models (DCF, growth rates, margins, or ratio calculations).",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "calculation_type": {
+        "type": "string",
+        "enum": [
+          "dcf",
+          "ratios",
+          "growth_rate"
+        ],
+        "description": "Type of calculation to run"
+      },
+      "inputs": {
+        "type": "object",
+        "description": "Required numbers/inputs for the target calculation type"
+      }
+    },
+    "required": [
+      "calculation_type",
+      "inputs"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "challenge_id": 8,
+  "challenge_name": "Full Report + Graceful Degradation",
+  "query": "Generate a unified cross-sector CapEx and interest rate risk summary across all analysed sectors.",
+  "result_file": "results/challenge_8.md",
+  "evaluation": {
+    "heuristic_scores": {
+      "markdown_validation": 1.0,
+      "required_sections": 1.0,
+      "tabular_presentation": 0.0,
+      "source_attribution_count": 1.0,
+      "citation_format": 1.0,
+      "query_disambiguation": 1.0,
+      "assumption_listing": 1.0,
+      "graceful_degradation": 1.0,
+      "generation_time": 0.9714,
+      "retrieval_latency": 0.9818,
+      "token_efficiency": 1.0,
+      "plan_quality": 1.0
+    },
+    "llm_scores": {
+      "intent_classification": {
+        "score": 1.0,
+        "feedback": "The report correctly identifies the user's intent to receive a cross-sector summary focusing on CapEx and interest rate risk."
+      },
+      "entity_extraction": {
+        "score": 0.5,
+        "feedback": "While the disambiguation correctly identified target entities like major banks, the report explicitly states it could not cover the banking sector's CapEx or interest rate risk, failing to fulfill the cross-sector requirement."
+      },
+      "sub_task_decomposition": {
+        "score": 1.0,
+        "feedback": "The report is well-structured with clear headings and sub-sections, effectively breaking down the summary into logical analytical components."
+      },
+      "financial_data_coverage": {
+        "score": 0.9,
+        "feedback": "The report provides strong coverage of key financial metrics like CapEx, revenue growth, and operating margins for the covered tech sectors, citing specific figures and sources."
+      },
+      "missing_evidence_flag": {
+        "score": 1.0,
+        "feedback": "The report effectively flags missing information, particularly regarding the lack of specific financing structure data for interest rate risk and the inability to cover the banking sector."
+      },
+      "financial_reasoning": {
+        "score": 1.0,
+        "feedback": "The report demonstrates sound financial reasoning, linking CapEx trends to AI demand, explaining indirect interest rate risk, and connecting geopolitical factors to broader economic conditions."
+      },
+      "numerical_correctness": {
+        "score": 1.0,
+        "feedback": "The report presents specific numerical data consistently and precisely, providing quantitative backing for its claims without apparent internal inconsistencies."
+      },
+      "conflicting_source_synthesis": {
+        "score": 0.7,
+        "feedback": "The provided report snippet does not present conflicting figures from different sources, thus preventing a direct assessment of its ability to resolve or transparently disclose such discrepancies."
+      },
+      "hallucination_score": {
+        "score": 1.0,
+        "feedback": "The report exhibits no hallucination, explicitly flagging data gaps and attributing all presented information to identified sources."
+      },
+      "depth_analysis": {
+        "score": 0.9,
+        "feedback": "The analysis delves beyond surface-level facts, exploring the drivers of CapEx, the interdependencies between sectors, and the macro-level implications of geopolitical tensions on financial conditions."
+      },
+      "synthesis_quality": {
+        "score": 1.0,
+        "feedback": "The report presents a cohesive and well-structured narrative, synthesizing various data points and sector insights into a unified and analytical summary."
+      }
+    },
+    "all_scores": {
+      "markdown_validation": 1.0,
+      "required_sections": 1.0,
+      "tabular_presentation": 0.0,
+      "source_attribution_count": 1.0,
+      "citation_format": 1.0,
+      "query_disambiguation": 1.0,
+      "assumption_listing": 1.0,
+      "graceful_degradation": 1.0,
+      "generation_time": 0.9714,
+      "retrieval_latency": 0.9818,
+      "token_efficiency": 1.0,
+      "plan_quality": 1.0,
+      "intent_classification": 1.0,
+      "entity_extraction": 0.5,
+      "sub_task_decomposition": 1.0,
+      "financial_data_coverage": 0.9,
+      "missing_evidence_flag": 1.0,
+      "financial_reasoning": 1.0,
+      "numerical_correctness": 1.0,
+      "conflicting_source_synthesis": 0.7,
+      "hallucination_score": 1.0,
+      "depth_analysis": 0.9,
+      "synthesis_quality": 1.0
+    },
+    "aggregated": {
+      "intent_alignment_avg": 0.8333,
+      "retrieval_evidence_avg": 0.975,
+      "content_rigor_avg": 0.92,
+      "structure_presentation_avg": 0.6667,
+      "edge_cases_avg": 1.0,
+      "performance_avg": 0.9883,
+      "overall_quality_score": 0.9066,
+      "letter_grade": "A+"
+    },
+    "performance": {
+      "generation_time_sec": 18.0,
+      "retrieval_latency_sec": 6.0,
+      "token_estimate": 2848,
+      "word_count": 2191,
+      "char_count": 205069,
+      "tool_call_count": 4
+    },
+    "eval_latency_sec": 16.784
+  }
+}

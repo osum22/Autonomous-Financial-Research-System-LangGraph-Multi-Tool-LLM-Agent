@@ -1,0 +1,33 @@
+{
+  "name": "report_generator",
+  "description": "Assembles gathered facts and analysis into a highly structured, professionally formatted research report.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "template": {
+        "type": "string",
+        "enum": [
+          "investment_report",
+          "earnings_brief",
+          "risk_assessment"
+        ],
+        "description": "Format template to use"
+      },
+      "sections": {
+        "type": "object",
+        "description": "Key-value dictionary containing text sections (e.g., 'Executive Summary', 'Financial Analysis')"
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of sources used in the report for citation"
+      }
+    },
+    "required": [
+      "template",
+      "sections"
+    ]
+  }
+}

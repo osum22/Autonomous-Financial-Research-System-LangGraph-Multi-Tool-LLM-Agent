@@ -1,0 +1,40 @@
+{
+  "name": "financial_data_api",
+  "description": "Retrieves structured financial statements (income statement, balance sheet, or cash flow) for a company.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "ticker": {
+        "type": "string",
+        "description": "Stock ticker symbol (e.g., AAPL)"
+      },
+      "statement_type": {
+        "type": "string",
+        "enum": [
+          "income",
+          "balance",
+          "cashflow"
+        ],
+        "description": "Type of financial statement"
+      },
+      "period": {
+        "type": "string",
+        "enum": [
+          "annual",
+          "quarterly"
+        ],
+        "description": "Period frequency of the statements"
+      },
+      "years": {
+        "type": "integer",
+        "default": 3,
+        "description": "Number of historical years to retrieve"
+      }
+    },
+    "required": [
+      "ticker",
+      "statement_type",
+      "period"
+    ]
+  }
+}

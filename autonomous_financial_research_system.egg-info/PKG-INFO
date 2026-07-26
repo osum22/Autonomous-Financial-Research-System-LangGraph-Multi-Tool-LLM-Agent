@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: autonomous-financial-research-system
+Version: 0.1.0
+Summary: Autonomous Financial Research System – LangGraph & Multi-Tool LLM Agent
+Author: Soham Khedekar
+Requires-Python: >=3.9
+Dynamic: author
+Dynamic: requires-python
+Dynamic: summary

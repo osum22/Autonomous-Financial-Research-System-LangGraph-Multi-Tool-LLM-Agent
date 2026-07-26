@@ -1,0 +1,21 @@
+{
+  "name": "web_search",
+  "description": "Performs an AI-optimized web search to retrieve current news, analyst commentary, or general information.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "The search query (e.g., 'Apple quarterly growth rate Q4 2025')"
+      },
+      "num_results": {
+        "type": "integer",
+        "default": 10,
+        "description": "Number of search results to return"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

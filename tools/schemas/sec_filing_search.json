@@ -1,0 +1,31 @@
+{
+  "name": "sec_filing_search",
+  "description": "Retrieves SEC filings (10-K, 10-Q, 8-K, DEF 14A) from EDGAR for a given company ticker.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "ticker": {
+        "type": "string",
+        "description": "Stock ticker symbol (e.g., AAPL)"
+      },
+      "filing_type": {
+        "type": "string",
+        "enum": [
+          "10-K",
+          "10-Q",
+          "8-K",
+          "DEF 14A"
+        ],
+        "description": "Type of SEC filing to retrieve"
+      },
+      "year": {
+        "type": "integer",
+        "description": "Filing year (optional, defaults to most recent)"
+      }
+    },
+    "required": [
+      "ticker",
+      "filing_type"
+    ]
+  }
+}

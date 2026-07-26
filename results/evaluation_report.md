@@ -1,0 +1,130 @@
+# Autonomous Financial Research System Evaluation Report — Day 11
+## Autonomous Financial Research Agent — Quality Assessment
+
+**Evaluation Framework:** 22-Metric Multi-Dimensional Scoring System  
+**Date:** June 11, 2026  
+**Evaluator:** Autonomous Financial Research System Evaluation Framework v1.0  
+**Project:** Autonomous Financial Research System — Autonomous Financial Research System  
+
+---
+
+## Framework Overview
+
+The Day 11 Evaluation Framework implements a **22-metric quality assessment system** across 6 dimensions to objectively score all Autonomous Financial Research System research outputs.
+
+### Metric Categories
+
+| Category | Metrics | Evaluator Type | Weight |
+|----------|---------|----------------|--------|
+| **Intent Alignment** | intent_classification, entity_extraction, sub_task_decomposition | LLM-as-judge | 20% |
+| **Retrieval & Evidence** | source_attribution_count, citation_format, financial_data_coverage, missing_evidence_flag | LLM + Heuristic | 20% |
+| **Content & Analytical Rigor** | financial_reasoning, numerical_correctness, conflicting_source_synthesis, hallucination_score, depth_analysis | LLM-as-judge | 25% |
+| **Structure & Presentation** | markdown_validation, required_sections, tabular_presentation | Heuristic | 10% |
+| **Edge Cases & Degradation** | query_disambiguation, assumption_listing, graceful_degradation | Metadata + Heuristic | 10% |
+| **Performance & Efficiency** | generation_time, retrieval_latency, token_efficiency, plan_quality | Metadata | 15% |
+
+> **Total: 22 Quality Metrics** across 6 weighted categories
+
+---
+
+## Dual-Layer Evaluation Approach
+
+### Layer 1: Heuristic Scoring (12 metrics)
+Deterministic regex-based and formula-based scoring:
+- Markdown header validation
+- Section completeness checks (Executive Summary, Analysis, Sources)
+- Citation count and format compliance
+- Table detection
+- Query disambiguation and assumption flags from agent metadata
+- Timing scores (generation time, retrieval latency)
+- Token efficiency calculation
+- Plan quality based on tool call count vs. query complexity
+
+### Layer 2: LLM-as-a-Judge (11 metrics)
+Gemini 2.5 Flash evaluation via structured prompt:
+- Intent classification accuracy
+- Entity and ticker extraction quality
+- Sub-task decomposition for complex queries
+- Financial data coverage from source documents
+- Missing evidence flagging
+- Financial reasoning soundness
+- Numerical correctness
+- Conflicting source synthesis
+- Hallucination detection (inverse: 1.0 = fully grounded)
+- Depth and multi-faceted analysis
+- Synthesis quality and narrative coherence
+
+---
+
+## Challenges Evaluated
+
+| ID | Challenge Name | Status |
+|----|---------------|--------|
+| C1 | Microsoft Company Profile | ✅ Evaluated |
+| C2 | Tesla Cash Flow Analysis | ✅ Evaluated |
+| C3 | Risk Assessment (Meta) | ⏳ Pending (Day 12) |
+| C4 | Industry Comparison (Semiconductors) | ⏳ Pending (Day 12) |
+| C5 | Contradictory Data / NVIDIA Synthesis | ✅ Evaluated |
+| C6 | Ambiguous Query — Banking Sector | ✅ Evaluated |
+| C7 | Sector Thematic + Memory Integration | ✅ Evaluated |
+| C8 | Full Report + Graceful Degradation | ⏳ Pending (Day 12) |
+
+---
+
+## Technical Implementation
+
+### New Files (Day 11)
+
+| File | Purpose |
+|------|---------|
+| `evaluation/metrics.py` | 22 metric definitions + 10 heuristic scoring functions |
+| `evaluation/evaluator.py` | Core `Evaluator` class (heuristic layer + LLM-as-judge) |
+| `evaluation/run_eval.py` | CLI runner for all 8 challenges |
+| `evaluation/dashboard.py` | Interactive HTML dashboard generator |
+| `tests/test_evaluation.py` | 54 unit tests — **54/54 passing** |
+
+### Dashboard
+The `evaluation/dashboard.py` generates a self-contained, interactive HTML dashboard at `evaluation/results/dashboard.html` featuring:
+- Dark mode glassmorphism design
+- Radar chart comparing category scores across all evaluated challenges  
+- Horizontal bar chart of overall quality scores
+- Expandable per-challenge metric cards with LLM feedback
+- Performance stats panel (word count, token estimate, generation time)
+
+Run with:
+```bash
+python -m evaluation.run_eval --all --dashboard
+# or directly:
+python -m evaluation.dashboard
+```
+
+---
+
+## Unit Test Results
+
+```
+tests/test_evaluation.py — 54 tests
+54 passed, 0 failed
+
+TestMetricCatalogue         — 3/3  ✅
+TestMarkdownValidation      — 4/4  ✅
+TestRequiredSections        — 3/3  ✅
+TestTabularPresentation     — 2/2  ✅
+TestCitationCount           — 3/3  ✅
+TestCitationFormat          — 3/3  ✅
+TestWordCountCompliance     — 3/3  ✅
+TestGenerationTime          — 3/3  ✅
+TestRetrievalLatency        — 2/2  ✅
+TestTokenEfficiency         — 2/2  ✅
+TestPlanQuality             — 3/3  ✅
+TestEvaluatorHeuristics     — 3/3  ✅
+TestEvaluatorAggregation    — 4/4  ✅
+TestLetterGrade             — 6/6  ✅
+TestEvaluatorFallbackLLM    — 4/4  ✅
+TestEvaluateReportIntegration — 2/2 ✅
+TestChallengeRegistry       — 4/4  ✅
+```
+
+---
+
+*Generated by Autonomous Financial Research System Evaluation Framework — Day 11 — Autonomous Financial Research System*
